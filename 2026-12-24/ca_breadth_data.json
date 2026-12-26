@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-24",
+ "week_label": "Dec 24, 2026",
+ "header": "TSX stocks: 45% above 50-day, 40% above 200-day (down from 48% / 47%)",
+ "sources": "TSX Daily Trading Reports, WalletInvestor",
+ "breadth_source": "Barchart (Dec 24 close)",
+ "rows": [
+  {
+   "sector": "Tech",
+   "phase": "Market bottom",
+   "m1_vs_tsx": 19.2,
+   "above_200d": 60,
+   "above_50d": 53
+  },
+  {
+   "sector": "Discretionary",
+   "phase": "Market bottom",
+   "m1_vs_tsx": -3.1,
+   "above_200d": 63,
+   "above_50d": 50
+  },
+  {
+   "sector": "Telecom",
+   "phase": "Bull market",
+   "m1_vs_tsx": -5.0,
+   "above_200d": 40,
+   "above_50d": 80
+  },
+  {
+   "sector": "Industrials",
+   "phase": "Bull market",
+   "m1_vs_tsx": -2.2,
+   "above_200d": 63,
+   "above_50d": 60
+  },
+  {
+   "sector": "Materials",
+   "phase": "Market top",
+   "m1_vs_tsx": 4.8,
+   "above_200d": 23,
+   "above_50d": 30
+  },
+  {
+   "sector": "Energy",
+   "phase": "Market top",
+   "m1_vs_tsx": 1.9,
+   "above_200d": 46,
+   "above_50d": 31
+  },
+  {
+   "sector": "Staples",
+   "phase": "Bear market",
+   "m1_vs_tsx": -4.1,
+   "above_200d": 78,
+   "above_50d": 67
+  },
+  {
+   "sector": "Health Care",
+   "phase": "Bear market",
+   "m1_vs_tsx": -2.9,
+   "above_200d": 80,
+   "above_50d": 80
+  },
+  {
+   "sector": "Utilities",
+   "phase": "Bear market",
+   "m1_vs_tsx": 2.6,
+   "above_200d": 92,
+   "above_50d": 92
+  },
+  {
+   "sector": "Financials",
+   "phase": "Bear market",
+   "m1_vs_tsx": -5.7,
+   "above_200d": 55,
+   "above_50d": 55
+  },
+  {
+   "sector": "Real Estate",
+   "phase": "Bear market",
+   "m1_vs_tsx": -3.1,
+   "above_200d": 53,
+   "above_50d": 94
+  }
+ ]
+}
